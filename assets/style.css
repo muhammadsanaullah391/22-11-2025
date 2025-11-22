@@ -1,0 +1,13 @@
+.container {
+  border: 5px solid black;
+}
+
+.row {
+  border: 5px solid red;
+}
+
+.my-col {
+  border: 5px solid green;
+  text-align: center;
+  font-size: 2rem;
+}
