@@ -3,22 +3,35 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- bootstrap link -->
     <link rel="stylesheet" href="./assets/bootstrap.css" />
+    <!-- style link -->
     <link rel="stylesheet" href="./assets/style.css" />
+    <!-- font awesome link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <title>Document</title>
   </head>
   <body>
     <div class="container">
-      <div class="row">
-        <div class="my-col col-md">1</div>
-        <div class="my-col col-md">2</div>
-        <div class="my-col col-md">3</div>
-      </div>
-      <div class="row">
-        <div class="my-col col-md">1</div>
-        <div class="my-col col-md">2</div>
-        <div class="my-col col-md">3</div>
-      </div>
+      <header class="row">
+        <div class="col-6">Logo</div>
+        <div class="col-6 nav-icons text-end">
+          <i class="fa-solid fa-bars"></i>
+          <i class="fa-solid fa-xmark d-none"></i>
+        </div>
+        <nav class="col-12 col-md-6">
+          <a href="#" class="link">Home</a>
+          <a href="#" class="link">About</a>
+          <a href="#" class="link">Services</a>
+          <a href="#" class="link">Contact</a>
+        </nav>
+      </header>
     </div>
     <script src="./assets/bootstrap.min.js"></script>
   </body>

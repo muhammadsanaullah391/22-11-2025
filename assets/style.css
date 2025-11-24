@@ -2,7 +2,7 @@
   border: 5px solid black;
 }
 
-.row {
+.container .row {
   border: 5px solid red;
 }
 
@@ -10,4 +10,21 @@
   border: 5px solid green;
   text-align: center;
   font-size: 2rem;
+}
+
+.nav-icons {
+  display: none;
+}
+
+.link {
+  padding: 1rem;
+}
+
+.show .navbar {
+}
+
+@media (width <= 765px) {
+  .nav-icons {
+    display: block;
+  }
 }
